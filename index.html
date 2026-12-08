@@ -492,7 +492,9 @@
     
     <!-- About Page -->
     <section id="about" class="page">
-      
+      <h2 data-i18n="about-title">关于</h2>
+      <div class="social-links">
+        <a href="https://github.com/ruhuang2001">GitHub · ruhuang2001</a>
       </div>
     </section>
   </main>
@@ -624,28 +626,20 @@
       
       // Handle direct navigation via URL hash
       function handleHashChange() {
-        const hash = window.location.hash.substring(1) || 'home';
+        const hash = window.location.hash.substring(1);
+        const pageId = Array.from(pages).some(page => page.id === hash) ? hash : 'home';
         navLinks.forEach(link => {
-          link.classList.remove('active');
-          if (link.getAttribute('data-page') === hash) {
-            link.classList.add('active');
-          }
+          link.classList.toggle('active', link.dataset.page === pageId);
         });
-        
         pages.forEach(page => {
-          page.classList.remove('active');
-          if (page.id === hash) {
-            page.classList.add('active');
-          }
+          page.classList.toggle('active', page.id === pageId);
         });
       }
       
       window.addEventListener('hashchange', handleHashChange);
       
       // Initial load
-      if (window.location.hash) {
-        handleHashChange();
-      }
+      handleHashChange();
     });
   </script>
 </body>

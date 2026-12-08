@@ -33,10 +33,10 @@ jobs:
       - name: Setup pnpm
         run: npm i -g pnpm@10.28.0
 
-      - name: Copy index.html to dist
+      - name: Copy site pages to dist
         run: |
           mkdir -p dist
-          cp index.html dist/
+          cp index.html 404.html dist/
 
       # 构建 aigc-dev 演示文稿
       - name: Install dependencies for aigc-dev
@@ -84,7 +84,6 @@ jobs:
           cp -r dist/* ../../dist/talks/from-chat-to-agent/
           mkdir -p ../../dist/talks/from-chat-to-agent/styles
           cp styles/index.css styles/variant.css ../../dist/talks/from-chat-to-agent/styles/
-          cp dist/index.html ../../dist/404.html
 
       - name: Setup Pages
         uses: actions/configure-pages@v6

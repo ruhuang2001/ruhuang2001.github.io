@@ -18,7 +18,7 @@
     "playwright-chromium": "^1.65.0"
   },
   "overrides": {
-    "dompurify": "3.4.17",
+    "dompurify": "3.5.1",
     "katex": "0.18.7",
     "floating-vue": "5.2.2",
     "image-size": "2.0.4",

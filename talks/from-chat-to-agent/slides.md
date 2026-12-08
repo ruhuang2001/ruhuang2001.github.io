@@ -333,7 +333,7 @@ title: Observability / SigNoz
 ---
 
 <div class="iframe-heading">Observability</div>
-<div class="case-evidence observability-evidence"><div class="case-evidence__copy"><h2>系统持续监测</h2></div><div class="case-evidence__visual observability-single"><div class="observability-stage"><div class="observability-media"><img :src="'./SigNoz.png'" alt="SigNoz 可观测性面板" /></div><div v-click class="observability-media observability-media--next"><img :src="'./SigNozMCPAndNotice.JPG'" alt="SigNoz MCP 与告警通知" /></div></div><div class="observability-single__caption case-evidence__annotation"><span class="observability-single__base-caption">SigNoz 可观测性面板</span><span class="observability-single__next-caption">SigNoz Alert 和 MCP</span></div></div></div>
+<div class="case-evidence observability-evidence"><div class="case-evidence__copy"><h2>系统持续监测</h2></div><div class="case-evidence__visual observability-single"><div class="observability-stage"><div class="observability-media"><img :src="'./SigNoz.webp'" alt="SigNoz 可观测性面板" /></div><div v-click class="observability-media observability-media--next"><img :src="'./SigNozMCPAndNotice.JPG'" alt="SigNoz MCP 与告警通知" /></div></div><div class="observability-single__caption case-evidence__annotation"><span class="observability-single__base-caption">SigNoz 可观测性面板</span><span class="observability-single__next-caption">SigNoz Alert 和 MCP</span></div></div></div>
 <DeckFooter section="Practice" />
 
 ---

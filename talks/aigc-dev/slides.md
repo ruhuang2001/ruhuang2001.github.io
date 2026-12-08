@@ -265,7 +265,7 @@ transition: none
   <div v-click class="absolute" style="left: 400px; top: 150px;">
     <video 
       ref="video"
-      src="/qwen.mov"
+      src="/qwen.mp4"
       width="500"
       height="375"
       muted
@@ -415,7 +415,7 @@ transition: none
   <div v-click class="absolute" style="left: 400px; top: 150px;">
     <video 
       ref="video"
-      src="/agent.mov"
+      src="/agent.mp4"
       width="500"
       height="375"
       muted
@@ -584,7 +584,7 @@ transition: none
   
   <!-- 右侧图片部分 -->
   <div class="flex items-center justify-center">
-    <img src="/dualTranslate.png" alt="双语翻译" class="max-w-[150%] h-auto rounded-lg shadow-xl">
+    <img src="/dualTranslate.webp" alt="双语翻译" class="max-w-[150%] h-auto rounded-lg shadow-xl">
   </div>
 </div>
 

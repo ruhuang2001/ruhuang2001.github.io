@@ -1,0 +1,40 @@
+name: Slidev CI
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'talks/**'
+      - 'scripts/apply-security-patches.mjs'
+      - 'scripts/security-patches/**'
+      - '.github/workflows/slidev-ci.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+
+      - name: Build aigc-dev
+        working-directory: talks/aigc-dev
+        env:
+          PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1'
+        run: |
+          npm ci
+          npm run build
+
+      - name: Setup pnpm
+        run: npm i -g pnpm@10.28.0
+
+      - name: Build from-chat-to-agent
+        working-directory: talks/from-chat-to-agent
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm run build

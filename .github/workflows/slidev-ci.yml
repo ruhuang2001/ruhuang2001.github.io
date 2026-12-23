@@ -37,4 +37,5 @@ jobs:
         working-directory: talks/from-chat-to-agent
         run: |
           pnpm install --frozen-lockfile
+          pnpm exec playwright install --with-deps chromium
           pnpm run build
